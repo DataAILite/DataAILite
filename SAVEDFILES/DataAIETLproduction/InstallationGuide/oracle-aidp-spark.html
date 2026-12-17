@@ -36,9 +36,9 @@
             <p><strong>Distribution:</strong> Production</p>
             <p><strong>Source document:</strong> <code>Oracle/docs/INSTALLATION_AND_USAGE.md</code></p>
             <p><strong>Source SHA-256:</strong> <code>3e7fd5f380ae3ca5eeb6568f9d131bb72c13cb6585b96da5401e00feee86a493</code></p>
-            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Oracle-1.0.0.zip">Download the applicable package</a> | <a href="../licenses/oracle-aidp-spark.html">Read the applicable license</a></p>
+            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Oracle-1.1.0.zip">Download the applicable package</a> | <a href="../licenses/oracle-aidp-spark.html">Read the applicable license</a></p>
 
-            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Oracle-1.0.0.zip">Oracle package 1.0.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
+            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Oracle-1.1.0.zip">Oracle package 1.1.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
         </div>
         <h1 id="installation-and-usage-for-oracle-cloud-marketplace">Installation and Usage for Oracle Cloud Marketplace</h1>
 <h2 id="delivery-model">Delivery model</h2>
@@ -48,17 +48,17 @@
 <h2 id="production-candidate-artifacts">Production-candidate artifacts</h2>
 <p>Install these matching-version modules together:</p>
 <ul>
-<li><code>dataai-spark-api-1.0.0.jar</code></li>
-<li><code>dataai-spark-quality-1.0.0.jar</code></li>
-<li><code>dataai-spark-core-1.0.0.jar</code></li>
-<li><code>dataai-spark-functions-1.0.0.jar</code></li>
+<li><code>dataai-spark-api-1.1.0.jar</code></li>
+<li><code>dataai-spark-quality-1.1.0.jar</code></li>
+<li><code>dataai-spark-core-1.1.0.jar</code></li>
+<li><code>dataai-spark-functions-1.1.0.jar</code></li>
 </ul>
 <p>The CLI JAR is optional. Spark and Hadoop are provided by the customer runtime and are not bundled by DataAI.</p>
 <h2 id="generic-spark-usage">Generic Spark usage</h2>
 <p>Add all required JARs to the Spark driver and executor classpaths using the target platform&#39;s supported library or <code>--jars</code> mechanism. Then call <code>DataAiPipeline</code> and the functions in <code>com.dataai.etl.spark.functions</code>. The complete inventory is in <code>FUNCTION_CATALOG.md</code>.</p>
 <p>Customer code supplies <code>Dataset&lt;Row&gt;</code> inputs and decides whether returned DataFrames are written. DataAI performs no automatic persistence.</p>
 <h2 id="production">Production</h2>
-<p>Deploy immutable version <code>1.0.0</code> only after Yanbor release authorization, commercial entitlement, and target-platform validation. Obtain it from the approved marketplace artifact, authenticated Maven repository, or customer artifact repository. Verify checksums and pin the exact version.</p>
+<p>Deploy immutable version <code>1.1.0</code> only after Yanbor release authorization, commercial entitlement, and target-platform validation. Obtain it from the approved marketplace artifact, authenticated Maven repository, or customer artifact repository. Verify checksums and pin the exact version.</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <ul>
 <li><code>UnsupportedClassVersionError</code>: select a Java 17-compatible runtime.</li>

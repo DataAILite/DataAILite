@@ -36,9 +36,9 @@
             <p><strong>Distribution:</strong> Production</p>
             <p><strong>Source document:</strong> <code>NuGet/docs/INSTALLATION_AND_USAGE.md</code></p>
             <p><strong>Source SHA-256:</strong> <code>c9acdb5e3dde6eee24c317b0107e9b75f969d86d142753e752daa727d56f0e9a</code></p>
-            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=Yanbor.DataAI.Etl.Spark.1.0.0.nupkg">Download the applicable package</a> | <a href="../licenses/dotnet.html">Read the applicable license</a></p>
+            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=Yanbor.DataAI.Etl.Spark.1.1.0.nupkg">Download the applicable package</a> | <a href="../licenses/dotnet.html">Read the applicable license</a></p>
 
-            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=Yanbor.DataAI.Etl.Spark.1.0.0.nupkg">Integration package 1.0.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=Yanbor.DataAI.Etl.Spark.Runtime.1.0.0.nupkg">Runtime package 1.0.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
+            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=Yanbor.DataAI.Etl.Spark.1.1.0.nupkg">Integration package 1.1.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=Yanbor.DataAI.Etl.Spark.Runtime.1.1.0.nupkg">Runtime package 1.1.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
         </div>
         <h1 id="dataai-etl-nuget-installation-and-usage">DataAI ETL NuGet Installation and Usage</h1>
 <h2 id="requirements">Requirements</h2>
@@ -52,7 +52,7 @@
 <h2 id="install-from-a-private-feed">Install from a private feed</h2>
 <pre><code class="language-powershell">dotnet nuget add source &quot;&lt;PRIVATE-FEED-URL&gt;&quot; --name DataAI
 dotnet add package Yanbor.DataAI.Etl.Spark `
-  --version 1.0.0 `
+  --version 1.1.0 `
   --source DataAI
 </code></pre>
 <p><code>Yanbor.DataAI.Etl.Spark</code> depends on
@@ -110,7 +110,7 @@ time-series, business, market, geographic, insight, and matrix-balancing APIs
 included in the runtime. The quality CLI is directly configurable from the
 .NET helper. Other functions are invoked through the packaged Java APIs.</p>
 <p>Direct Microsoft.Spark <code>DataFrame</code> extension methods are not claimed in this
-<code>1.0.0</code> package. They require a separately implemented and externally
+<code>1.1.0</code> package. They require a separately implemented and externally
 validated JVM bridge. No external DataAI service is required.</p>
 <h2 id="customer-control-and-writes">Customer control and writes</h2>
 <p>The package performs no installation-time or build-time network calls beyond

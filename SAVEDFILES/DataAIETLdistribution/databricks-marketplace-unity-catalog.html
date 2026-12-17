@@ -16,7 +16,7 @@
     <h2>1. Prepare the immutable Databricks release</h2>
     <ol class="steps">
         <li>Verify customer/listing authorization, license/order, cloud and Region, workspace, Unity Catalog metastore, compute access mode, Spark/Scala/Java runtime, users, and support owner.</li>
-        <li>Obtain <code>DataAIETL-Databricks-1.0.0.zip</code> and <code>ARTIFACTS.sha256</code>. Recompute hashes and inspect JARs, notebooks, configuration examples, documentation, license references, and sample data.</li>
+        <li>Obtain <code>DataAIETL-Databricks-1.1.0.zip</code> and <code>ARTIFACTS.sha256</code>. Recompute hashes and inspect JARs, notebooks, configuration examples, documentation, license references, and sample data.</li>
         <li>Run the packaged local smoke test when compatible, then test on the claimed Databricks Runtime with an isolated catalog/schema and fictional data.</li>
         <li>Run <code>00_INSTALL_AND_VERIFY.py</code> before quality, analytics, matrix, and BI examples. Record output, runtime, access mode, hashes, and approver.</li>
     </ol>
@@ -25,7 +25,7 @@
     <ol class="steps">
         <li>Have the customer create or select a governed catalog, schema, and volume for licensed DataAI artifacts. Use managed storage or an approved external location according to customer policy.</li>
         <li>Grant the uploader only the required catalog/schema/volume permissions. Grant production job principals <code>READ VOLUME</code> and avoid broad workspace-user access.</li>
-        <li>Upload the immutable <code>1.0.0</code> JARs, notebooks/configs where appropriate, checksum manifest, and license certificate reference. Use a versioned directory and do not overwrite it.</li>
+        <li>Upload the immutable <code>1.1.0</code> JARs, notebooks/configs where appropriate, checksum manifest, and license certificate reference. Use a versioned directory and do not overwrite it.</li>
         <li>Compare hashes after upload/download. Add the approved volume JARs as Databricks Job or compute libraries using the current supported UI/API.</li>
         <li>For standard access mode, configure any required library allowlist and confirm permissions with the actual job service principal.</li>
         <li>Import or reference the notebooks, replace sample locations with governed customer locations, keep secrets in Databricks secret management, and run the complete acceptance sequence.</li>

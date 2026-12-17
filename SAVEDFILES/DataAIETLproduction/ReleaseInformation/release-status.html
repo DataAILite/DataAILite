@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DataAI ETL 1.1.0 — Production Build Status</title>
+    <style>
+        :root { color-scheme: light; font-family: "Segoe UI", Arial, sans-serif; }
+        body { margin: 0; background: #f4f7fb; color: #172033; line-height: 1.6; }
+        main { max-width: 900px; margin: 32px auto; padding: 0 20px 48px; }
+        .card { background: #fff; border: 1px solid #d9e1ec; border-radius: 10px; box-shadow: 0 4px 18px rgba(23,32,51,.08); padding: 30px 36px; }
+        h1 { margin-top: 0; font-size: 1.45rem; }
+        h2 { font-size: 1rem; margin: 22px 0 6px; border-bottom: 1px solid #e0e7f0; padding-bottom: 3px; }
+        .meta { padding: 10px 16px; background: #eef4ff; border-left: 4px solid #2a64c5; margin: 0 0 20px; font-size: 13px; }
+        .meta p { margin: 3px 0; }
+        .notice { padding: 12px 16px; background: #fff4df; border-left: 4px solid #c9860a; margin: 16px 0; color: #4d3300; }
+        ul, ol { padding-left: 22px; }
+        li { margin-bottom: 4px; }
+        code { padding: 2px 5px; background: #eef1f5; border-radius: 4px; font-size: 13px; }
+        a { color: #174ea6; }
+        a:hover { text-decoration: underline; }
+        .back { font-size: 13px; margin-bottom: 16px; display: block; }
+    </style>
+</head>
+<body>
+<main>
+    <a class="back" href="status.html">&larr; Back to production status</a>
+    <article class="card">
+        <h1>DataAI ETL 1.1.0 &mdash; Production Build Status</h1>
+        <div class="meta">
+            <p><strong>Provider:</strong> Yanbor LLC, provider of the DataAI product</p>
+            <p><strong>Build version:</strong> 1.1.0</p>
+            <p><strong>Build classification:</strong> Immutable production candidate</p>
+            <p><strong>Created:</strong> September 26, 2026</p>
+        </div>
+
+        <p>This workspace contains the source and local build inputs for immutable DataAI ETL 1.1.0
+        product artifacts. It is separate from the <code>C:\Projects\DataAI.Etl</code> development workspace.</p>
+
+        <div class="notice">
+            The locally generated binaries may be used as production deliverables only after Yanbor LLC
+            completes the applicable legal, security, platform, marketplace, and release approvals.
+            Building a file does not grant a production license and does not mean a marketplace has certified it.
+        </div>
+
+        <h2>Local gates completed by this build</h2>
+        <ul>
+            <li>Immutable version <code>1.1.0</code> applied across executable packaging.</li>
+            <li>Java 17 / Spark 3.5.0 / Scala 2.12 Maven reactor build and tests.</li>
+            <li>Binary, source, and Javadoc JAR generation.</li>
+            <li>Product package generation and offline validation.</li>
+            <li>SHA-256 checksums and machine-readable artifact inventory.</li>
+            <li>Customer-side/no-hosted-service/no-telemetry product boundary retained.</li>
+            <li>Added <code>MatrixFunctions.minimumDepartureAdjustment(...)</code> and the
+                backward-compatible <code>balanceWithMinimumDeparture(...)</code> workflow with
+                explicit Spark row/column ordinals and final-error recalculation.</li>
+        </ul>
+
+        <h2>Gates that cannot be completed by a local build</h2>
+        <ul>
+            <li>Ownership verification for the Maven <code>com.dataai</code> namespace.</li>
+            <li>Yanbor production-license/order-form execution for a specific customer.</li>
+            <li>PGP/code-signing keys and organization signing approval.</li>
+            <li>Final dependency/container vulnerability disposition and formal SBOM review.</li>
+            <li>Databricks, AWS, Microsoft, Oracle, Google, Tableau, IRIS, and Alteryx
+                execution on the exact advertised external platform.</li>
+            <li>Marketplace partner onboarding, pricing, entitlement, certification, and reviewer approval.</li>
+            <li>Replacement of design-preview images with captures from externally validated
+                product execution where required.</li>
+        </ul>
+
+        <p>For those reasons, marketplace manifests retain <code>submissionReady: false</code> and
+        external-validation flags remain false. See the
+        <a href="production-release-report.html">production release report</a> for the final artifact-by-artifact result.</p>
+
+        <h2>Licensing</h2>
+        <p><code>LICENSE.md</code> is the production distribution notice. It does not itself grant production rights.
+        Production use requires a separate executed agreement, order form, or license certificate from Yanbor LLC.
+        The <a href="../CommercialLicense/index.html">sample commercial license agreement</a> is non-binding and
+        must not be treated as an executed customer license.</p>
+    </article>
+</main>
+</body>
+</html>

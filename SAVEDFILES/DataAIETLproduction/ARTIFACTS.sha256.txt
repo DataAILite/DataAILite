@@ -1,0 +1,13 @@
+fd14cbbd2c5e6e3f03cf2a23dfecd6958b7c42f95ab4dff914e000808286845d  DataAI_ETL_Alteryx_2026_1_Production_1.1.0.yxi
+b6c5e7b3371b212803da04971a23c71034a01cddbc0d80b72432a2cdecacd2b4  DataAIETL-Alteryx-1.1.0.zip
+2bde747ecd21780ac49ba243cd81576aaf0abcb3ceeca3a5b5a08994fe7b7596  DataAIETL-AWS-1.1.0.zip
+464b3a024313b91419c62ca0e635628eb261ed1ff4293dce99b6ee56646ebbfe  DataAIETL-Databricks-1.1.0.zip
+fce2a83f05fae2e5099fce1fb38c73f15a8b96e05e2c09ab0e0132008a901b7a  DataAIETL-Google-1.1.0.zip
+47b8cc330892955ade0552012cac3e6fd7379bd4048dcb8e9a551e3a124763cd  DataAIETL-IRIS-1.1.0.zip
+0cedfbf47ba7432590dcc02ebc13c5229b460c5838217b3f37f82f8dd77ddbff  DataAIETL-Maven-1.1.0.zip
+657e1909e5e30fe649894b3850066030dff8199cf906d8f68f97bc9752619f8e  DataAIETL-Microsoft-1.1.0.zip
+dabc1c0f95120fcfd96cfc1ebe4c28df6df1e9a35a800570d73165878ece399e  DataAIETL-Oracle-1.1.0.zip
+73f4709f0da882fa64d90aaeb864838eb75141c60ff412931fe88c46ad413005  DataAIETL-Spark-1.1.0.zip
+9ec55348a18320b5c8fad824a663df528a9a07852eeac13c4bad6cad0272828d  DataAIETL-Tableau-1.1.0.zip
+fb8f1c7d8884fb0d5da08434e13a1d56aa795a7f3b092a3000f1e0c8aa9ce58a  Yanbor.DataAI.Etl.Spark.1.1.0.nupkg
+cdaff44f0be2ba0fccaf57b7d600f7c471dc3b683588d057f0d86b63fc268e63  Yanbor.DataAI.Etl.Spark.Runtime.1.1.0.nupkg

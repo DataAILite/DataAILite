@@ -36,9 +36,9 @@
             <p><strong>Distribution:</strong> Production</p>
             <p><strong>Source document:</strong> <code>Databricks/docs/INSTALLATION_AND_USAGE.md</code></p>
             <p><strong>Source SHA-256:</strong> <code>4ee48bb920c4c7005f7f25ed9976c23901bc12447b0e7dc50a429a4193c849d8</code></p>
-            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Databricks-1.0.0.zip">Download the applicable package</a> | <a href="../licenses/databricks.html">Read the applicable license</a></p>
+            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Databricks-1.1.0.zip">Download the applicable package</a> | <a href="../licenses/databricks.html">Read the applicable license</a></p>
 
-            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Databricks-1.0.0.zip">Databricks package 1.0.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
+            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Databricks-1.1.0.zip">Databricks package 1.1.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
         </div>
         <h1 id="dataai-etl-databricks-installation-and-usage">DataAI ETL Databricks Installation and Usage</h1>
 <h2 id="1-confirm-prerequisites">1. Confirm prerequisites</h2>
@@ -46,7 +46,7 @@
 Spark 3.5.x, and Scala 2.12. Databricks Runtime 16.4 LTS with the Scala 2.12
 image is the initial validation target. Do not claim support until the selected
 runtime and access mode pass the provider checklist.</p>
-<p>This package contains immutable <code>1.0.0</code> production-candidate artifacts.
+<p>This package contains immutable <code>1.1.0</code> production-candidate artifacts.
 Commercial deployment requires Yanbor release authorization, the customer&#39;s
 applicable entitlement, and completion of the documented Databricks runtime
 validation gates.</p>
@@ -63,7 +63,7 @@ generic and may be replaced.</p>
 <li><code>READ VOLUME</code> for the delivered DataAI files.</li>
 <li><code>CREATE TABLE</code> only if optional output persistence is enabled.</li>
 </ul>
-<h2 id="3-upload-the-authorized-1-0-0-payload">3. Upload the authorized <code>1.0.0</code> payload</h2>
+<h2 id="3-upload-the-authorized-1-0-0-payload">3. Upload the authorized <code>1.1.0</code> payload</h2>
 <p>Upload the package contents to a Unity Catalog volume. With the Databricks CLI:</p>
 <pre><code class="language-powershell">databricks fs mkdir dbfs:/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl
 databricks fs cp .\lib dbfs:/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl/lib -r --overwrite
@@ -74,10 +74,10 @@ databricks fs cp .\docs dbfs:/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&
 customer agreements, or customer data with the delivered payload.</p>
 <h2 id="4-install-the-dataai-jars">4. Install the DataAI JARs</h2>
 <p>Install these four libraries on the cluster or Job compute:</p>
-<pre><code class="language-text">/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl/lib/dataai-spark-api-1.0.0.jar
-/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl/lib/dataai-spark-quality-1.0.0.jar
-/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl/lib/dataai-spark-core-1.0.0.jar
-/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl/lib/dataai-spark-functions-1.0.0.jar
+<pre><code class="language-text">/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl/lib/dataai-spark-api-1.1.0.jar
+/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl/lib/dataai-spark-quality-1.1.0.jar
+/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl/lib/dataai-spark-core-1.1.0.jar
+/Volumes/&lt;catalog&gt;/&lt;schema&gt;/&lt;volume&gt;/dataai-etl/lib/dataai-spark-functions-1.1.0.jar
 </code></pre>
 <p>In the Databricks UI, edit the compute resource, open <strong>Libraries</strong>, select
 <strong>Install new</strong>, choose the Unity Catalog volume source, and add each JAR.
@@ -123,7 +123,7 @@ balanced values, coefficients, and differences.</p>
 The resulting views can be queried from Databricks SQL or connected to Power BI
 and Tableau using their native Databricks connectors.</p>
 <h2 id="10-production-fulfillment">10. Production fulfillment</h2>
-<p>For licensed production use, obtain the authorized, signed <code>1.0.0</code> artifacts
+<p>For licensed production use, obtain the authorized, signed <code>1.1.0</code> artifacts
 from Yanbor LLC&#39;s authenticated Maven repository or an approved customer
 artifact repository. Pin the exact version in Jobs and cluster policies. Do
 not overwrite an existing production version.</p>

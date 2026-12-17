@@ -36,13 +36,13 @@
             <p><strong>Distribution:</strong> Production</p>
             <p><strong>Source document:</strong> <code>DataAIETLAlteryx/docs/INSTALLATION_AND_USAGE.md</code></p>
             <p><strong>Source SHA-256:</strong> <code>e331e2614da91319aab4138c2fc5adff97871909c4396714c2e8e24e14e537f5</code></p>
-            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Alteryx-1.0.0.zip">Download the applicable package</a> | <a href="../licenses/alteryx.html">Read the applicable license</a></p>
+            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Alteryx-1.1.0.zip">Download the applicable package</a> | <a href="../licenses/alteryx.html">Read the applicable license</a></p>
 
-            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAI_ETL_Alteryx_2026_1_Production_1.0.0.yxi">Alteryx YXI 1.0.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Alteryx-1.0.0.zip">Complete Alteryx package</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
+            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAI_ETL_Alteryx_2026_1_Production_1.1.0.yxi">Alteryx YXI 1.1.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Alteryx-1.1.0.zip">Complete Alteryx package</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
         </div>
         <h1 id="installation-and-usage">Installation and Usage</h1>
 <h2 id="1-verify-prerequisites">1. Verify prerequisites</h2>
-<p>For this <code>1.0.0</code> production candidate, use:</p>
+<p>For this <code>1.1.0</code> production candidate, use:</p>
 <ul>
 <li>Windows 64-bit;</li>
 <li>Alteryx Designer 2026.1;</li>
@@ -58,7 +58,7 @@ SDK 2.5.3 for embedded Python 3.13.11. A separately built and separately tested
 YXI is required for older Designer Python generations.</p>
 <h2 id="2-verify-the-download">2. Verify the download</h2>
 <p>From PowerShell in the extracted package directory:</p>
-<pre><code class="language-powershell">Get-FileHash .\install\DataAI_ETL_Alteryx_2026_1_Production_1.0.0.yxi -Algorithm SHA256
+<pre><code class="language-powershell">Get-FileHash .\install\DataAI_ETL_Alteryx_2026_1_Production_1.1.0.yxi -Algorithm SHA256
 </code></pre>
 <p>Compare the value with <code>CHECKSUMS.sha256</code> from the provider package.</p>
 <h2 id="3-confirm-commercial-entitlement">3. Confirm commercial entitlement</h2>
@@ -69,7 +69,7 @@ executed license.</p>
 <h2 id="4-install-the-yxi">4. Install the YXI</h2>
 <ol>
 <li>Close workflows that use older DataAI ETL tool versions.</li>
-<li>Double-click <code>DataAI_ETL_Alteryx_2026_1_Production_1.0.0.yxi</code>, or drag it into
+<li>Double-click <code>DataAI_ETL_Alteryx_2026_1_Production_1.1.0.yxi</code>, or drag it into
 Alteryx Designer.</li>
 <li>Select user or administrator installation according to the customer&#39;s
 deployment policy.</li>
@@ -80,7 +80,7 @@ deployment policy.</li>
 every execution worker and make Java, Spark, catalogs, and connector libraries
 available to the service account. Validate Server separately before use.</p>
 <h2 id="jar-installation-boundary">JAR installation boundary</h2>
-<p>The production YXI embeds the shaded commercial <code>dataai-spark-cli-1.0.0.jar</code>, and installing the YXI installs that JAR with the Alteryx tool runtime. The YXI does not automatically install the four unshaded DataAI library modules used by custom advanced-function Spark jobs; obtain and install those separately from the authorized production ZIP or private artifact repository. Every commercial JAR requires the customer&#39;s applicable Yanbor LLC authorization. Third-party platforms, runtimes, and drivers remain customer-provided and subject to their respective vendor license terms.</p>
+<p>The production YXI embeds the shaded commercial <code>dataai-spark-cli-1.1.0.jar</code>, and installing the YXI installs that JAR with the Alteryx tool runtime. The YXI does not automatically install the four unshaded DataAI library modules used by custom advanced-function Spark jobs; obtain and install those separately from the authorized production ZIP or private artifact repository. Every commercial JAR requires the customer&#39;s applicable Yanbor LLC authorization. Third-party platforms, runtimes, and drivers remain customer-provided and subject to their respective vendor license terms.</p>
 <h2 id="5-prepare-a-spark-source-table">5. Prepare a Spark source table</h2>
 <p>The tool operates on a Spark catalog table, not an in-memory Alteryx record
 stream. Load the sample CSV or an approved validation data set into a table,

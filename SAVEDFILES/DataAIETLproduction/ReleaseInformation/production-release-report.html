@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DataAI ETL 1.1.0 — Production-Candidate Build Report</title>
+    <style>
+        :root { color-scheme: light; font-family: "Segoe UI", Arial, sans-serif; }
+        body { margin: 0; background: #f4f7fb; color: #172033; line-height: 1.6; }
+        main { max-width: 1060px; margin: 32px auto; padding: 0 20px 48px; }
+        .card { background: #fff; border: 1px solid #d9e1ec; border-radius: 10px; box-shadow: 0 4px 18px rgba(23,32,51,.08); padding: 30px 36px; }
+        h1 { margin-top: 0; font-size: 1.45rem; }
+        h2 { font-size: 1rem; margin: 22px 0 6px; border-bottom: 1px solid #e0e7f0; padding-bottom: 3px; }
+        .meta { padding: 10px 16px; background: #eef4ff; border-left: 4px solid #2a64c5; margin: 0 0 20px; font-size: 13px; }
+        .meta p { margin: 3px 0; }
+        .notice { padding: 12px 16px; background: #fff4df; border-left: 4px solid #c9860a; margin: 16px 0; color: #4d3300; }
+        ul, ol { padding-left: 22px; }
+        li { margin-bottom: 4px; }
+        code { padding: 2px 5px; background: #eef1f5; border-radius: 4px; font-size: 13px; }
+        pre { background: #1e2638; color: #d4e0f4; border-radius: 6px; padding: 14px 18px; overflow-x: auto; font-size: 13px; line-height: 1.5; }
+        table { border-collapse: collapse; width: 100%; margin: 8px 0 16px; font-size: 13px; }
+        th { background: #663300; color: #fff; padding: 7px 10px; text-align: left; white-space: nowrap; }
+        td { border: 1px solid #d0d8e8; padding: 6px 10px; vertical-align: top; }
+        tr:nth-child(even) td { background: #f4f7fb; }
+        a { color: #174ea6; }
+        a:hover { text-decoration: underline; }
+        .back { font-size: 13px; margin-bottom: 16px; display: block; }
+    </style>
+</head>
+<body>
+<main>
+    <a class="back" href="status.html">&larr; Back to production status</a>
+    <article class="card">
+        <h1>DataAI ETL 1.1.0 &mdash; Production-Candidate Build Report</h1>
+        <div class="meta">
+            <p><strong>Provider:</strong> Yanbor LLC, provider of the DataAI product</p>
+            <p><strong>Build date:</strong> September 26, 2026</p>
+            <p><strong>Version:</strong> 1.1.0</p>
+            <p><strong>Local build result:</strong> Passed</p>
+            <p><strong>Marketplace publication status:</strong> Not authorized; external gates remain</p>
+        </div>
+
+        <h2>Outcome</h2>
+        <p>The complete DataAI ETL product set was rebuilt as immutable version <code>1.1.0</code>
+        under <code>C:\Projects\DataAIETLproduction</code>. All products use the same canonical Spark binaries.
+        The original <code>C:\Projects\DataAI.Etl</code> development workspace was not converted or overwritten.</p>
+        <p>Final customer/provider deliverables are in <code>artifacts\</code>. Verify them with
+        <code>artifacts\ARTIFACTS.sha256</code>; the machine-readable release and dependency records are
+        <code>artifacts\ARTIFACT_INVENTORY.json</code> and <code>artifacts\COMPONENT_INVENTORY.json</code>.</p>
+
+        <h2>Deliverables</h2>
+        <table>
+            <tr>
+                <th>Product / channel</th>
+                <th>Final artifact</th>
+                <th>Local result</th>
+                <th>External gate before public or advertised production use</th>
+            </tr>
+            <tr>
+                <td>Apache Spark / private Maven</td>
+                <td><code>DataAIETL-Spark-1.1.0.zip</code></td>
+                <td>Built and validated</td>
+                <td>Yanbor release authorization; private-repository customer test, or Central gates if public</td>
+            </tr>
+            <tr>
+                <td>Databricks</td>
+                <td><code>DataAIETL-Databricks-1.1.0.zip</code></td>
+                <td>Built and validated</td>
+                <td>Provider approval, public policy URLs, and exact Databricks Runtime execution</td>
+            </tr>
+            <tr>
+                <td>AWS Marketplace</td>
+                <td><code>DataAIETL-AWS-1.1.0.zip</code></td>
+                <td>Review/container-source kit built and validated</td>
+                <td>Build/scan/push approved image, EMR Serverless test, seller/pricing/entitlement review</td>
+            </tr>
+            <tr>
+                <td>Microsoft Marketplace</td>
+                <td><code>DataAIETL-Microsoft-1.1.0.zip</code></td>
+                <td>Review/component-source kit built and validated</td>
+                <td>Approved offer type, functional CNAB/AKS design if required, preview deployment, certification</td>
+            </tr>
+            <tr>
+                <td>Oracle Cloud Marketplace</td>
+                <td><code>DataAIETL-Oracle-1.1.0.zip</code></td>
+                <td>Review/container-source kit built and validated</td>
+                <td>Listing-type approval, image build/scan if used, OCI Data Flow test, Oracle review</td>
+            </tr>
+            <tr>
+                <td>Google Cloud Marketplace</td>
+                <td><code>DataAIETL-Google-1.1.0.zip</code></td>
+                <td>Review/container-source kit built and validated</td>
+                <td>Service name, image build/scan/push, buyer-project Dataproc test, Partner review</td>
+            </tr>
+            <tr>
+                <td>Maven Central</td>
+                <td><code>DataAIETL-Maven-1.1.0.zip</code></td>
+                <td>Repository-layout review kit built and validated</td>
+                <td>Verified namespace, complete public POM metadata, PGP signatures, clean Central validation, publication approval</td>
+            </tr>
+            <tr>
+                <td>Tableau</td>
+                <td><code>DataAIETL-Tableau-1.1.0.zip</code></td>
+                <td>Adapter, Accelerator, Hyper sample, and provider archive validated</td>
+                <td>Tableau Desktop render/interaction and connector tests, Partner/Exchange approval</td>
+            </tr>
+            <tr>
+                <td>InterSystems IRIS</td>
+                <td><code>DataAIETL-IRIS-1.1.0.zip</code></td>
+                <td>Adapter, IPM source, samples, and provider archive validated</td>
+                <td>Exact IRIS/JDBC/runtime and optional IPM tests, Open Exchange approval</td>
+            </tr>
+            <tr>
+                <td>Alteryx</td>
+                <td><code>DataAIETL-Alteryx-1.1.0.zip</code>; direct upload <code>DataAI_ETL_Alteryx_2026_1_Production_1.1.0.yxi</code></td>
+                <td>YXI, provider kit, seven adapter tests, and offline validator passed</td>
+                <td>Clean Designer 2026.1/Server tests, security verification, Partner review</td>
+            </tr>
+            <tr>
+                <td>NuGet / private .NET feed</td>
+                <td><code>Yanbor.DataAI.Etl.Spark.1.1.0.nupkg</code>; <code>Yanbor.DataAI.Etl.Spark.Runtime.1.1.0.nupkg</code></td>
+                <td>Both packages built; clean local-feed consumer compiled and ran</td>
+                <td>Signing policy, external customer environment test, distribution approval</td>
+            </tr>
+        </table>
+
+        <p>The AWS, Microsoft, Oracle, and Google ZIPs contain reviewed Dockerfile and marketplace source materials;
+        they are not substitutes for registry-pushed, provider-scanned container images. No cloud image, CNAB,
+        marketplace offer, or listing was created or published by this local build.</p>
+
+        <h2>Verification evidence</h2>
+        <ul>
+            <li>Maven reactor: nine modules at <code>1.1.0</code>, including API, testkit, quality, core, functions, CLI, Tableau, and IRIS adapters.</li>
+            <li>Maven tests: 12 passed; 0 failures, 0 errors, 0 skipped.</li>
+            <li>Release JARs: binary, source, and Javadoc artifacts generated; CLI shaded JAR generated.</li>
+            <li>Spark/Hadoop boundary: no <code>org/apache/spark</code> or <code>org/apache/hadoop</code> classes were found in the five canonical distributed DataAI JARs.</li>
+            <li>Canonical-binary check: every workspace copy of each core DataAI JAR has the same SHA-256 value as <code>SparkETL\lib</code>.</li>
+            <li>Alteryx: seven Python adapter/security tests passed; YXI and submission package validator passed.</li>
+            <li>NuGet: 43 function-catalog entries validated; both packages restored from a local package feed; consumer build completed with 0 warnings and 0 errors; consumer execution found all four library JARs and the CLI JAR.</li>
+            <li>Matrix balancing: minimum-departure post-balancing and the combined balance-and-adjust workflow passed formula, invariant, invalid-input, and end-to-end Spark tests.</li>
+            <li>Tableau: workbook, TWBX, fictional Hyper extract, images, CRLF, manifest, and checksums passed offline validation.</li>
+            <li>Final release set: 13 archives/packages checked; 10 provider ZIPs opened without corruption; hashes, component inventories, versioned names, and JAR boundaries passed <code>scripts\validate_release_set.py</code>.</li>
+        </ul>
+
+        <p>Expected local Spark warnings about missing native Windows Hadoop support do not indicate a DataAI test failure.
+        Production compatibility must still be verified on the customer's actual Spark platform.</p>
+
+        <h2>Release and license boundary</h2>
+        <div class="notice">
+            This result is an immutable <strong>production candidate</strong>, not marketplace certification and not
+            a production license grant. Marketplace manifests retain <code>submissionReady: false</code>;
+            external-validation flags remain false. Yanbor must approve the release and the customer must hold
+            applicable commercial rights before production use.
+        </div>
+        <p><code>LICENSE.md</code> is the production distribution notice.
+        The <a href="../CommercialLicense/index.html">sample commercial license agreement</a> is non-binding;
+        only an executed agreement, order form, or license certificate grants commercial rights.
+        The software is provided <strong>AS IS</strong>, with no obligations except those expressly accepted
+        in a signed commercial agreement.</p>
+
+        <h2>Reproduce and validate</h2>
+        <pre>Set-Location .\spark
+mvn --offline -Prelease-artifacts clean verify
+
+Set-Location ..
+python .\scripts\build_release_set.py
+python .\scripts\validate_release_set.py</pre>
+        <p>Individual product generators and validators remain under each product's <code>scripts\</code> directory.
+        Alteryx additionally requires the approved CPython 3.13 wheel set; Tableau asset regeneration requires the
+        Tableau Hyper API build dependency. Neither dependency changes the customer-side no-service boundary.</p>
+    </article>
+</main>
+</body>
+</html>

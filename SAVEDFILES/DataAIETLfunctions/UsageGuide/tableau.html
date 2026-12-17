@@ -15,7 +15,7 @@ tableau.dashboardMetrics().write()
     .format("delta")
     .mode(SaveMode.Append)
     .saveAsTable("analytics.dataai_dashboard_metrics");</code></pre>
-<p>Persist only the returned DataFrames the customer approves. For any analytical result use <code>TableauFunctionOutputs.withRunMetadata(...)</code>. For matrix balancing use <code>TableauFunctionOutputs.matrixBalance(...)</code> to retain convergence, iteration count, and maximum error.</p>
+<p>Persist only the returned DataFrames the customer approves. For any analytical result use <code>TableauFunctionOutputs.withRunMetadata(...)</code>. For matrix balancing, call <code>MatrixFunctions.balanceWithMinimumDeparture(...)</code> when the minimum-departure adjustment is required, then use <code>TableauFunctionOutputs.matrixBalance(...)</code> to retain convergence, iteration count, and maximum error.</p>
 <h2>3. Connect and replace sample data</h2>
 <ol><li>Expose the governed tables through Spark Thrift Server or a Databricks SQL warehouse.</li><li>In Tableau Desktop, connect with <strong>Spark SQL</strong> or <strong>Databricks</strong> using customer-approved authentication.</li><li>Use <strong>Data &gt; Replace Data Source</strong> to replace the sample <code>dataai_dashboard_metrics</code> source.</li><li>Add <code>dataai_pipeline_runs</code>, <code>dataai_quality_findings</code>, and <code>dataai_field_profiles</code> as needed.</li><li>Relate run tables to findings and profiles by <code>run_id</code>.</li><li>Relate findings to source rows by record key only when record-level access is authorized.</li></ol>
 <h2>4. Validate and publish</h2>

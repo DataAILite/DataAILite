@@ -18,7 +18,7 @@
         <li>Confirm the customer's Talend Studio/runtime release, Spark runtime, Java/Scala compatibility, approved Nexus or Artifactory service, and repository URLs.</li>
         <li>For MuleSoft, document whether the Mule flow will submit/poll a Spark job or read the committed results through an existing database/API connector.</li>
         <li>Approve the customer, version, repositories, users/workloads, environments, commercial agreement/order, and support contacts.</li>
-        <li>Separate evaluation, release, and snapshot repositories. Production DataAI version <code>1.0.0</code> belongs in a release repository, never a snapshot repository.</li>
+        <li>Separate evaluation, release, and snapshot repositories. Production DataAI version <code>1.1.0</code> belongs in a release repository, never a snapshot repository.</li>
     </ol>
 
     <h2>2. Publish the DataAI Maven modules</h2>
@@ -27,7 +27,7 @@
         <li>Compare each JAR and POM hash with the approved manifest. Inspect group ID, artifact ID, version, dependency graph, license/documentation metadata, and included notices.</li>
         <li>Create a publisher identity with deploy-only rights and customer/build identities with read-only rights. Keep credentials in approved secret stores.</li>
         <li>Deploy POMs and JARs in dependency order using the repository's supported Maven deployment method. Do not deploy a different file under an existing release coordinate.</li>
-        <li>Open the repository UI and confirm that every required DataAI <code>1.0.0</code> coordinate is present and anonymous access is disabled.</li>
+        <li>Open the repository UI and confirm that every required DataAI <code>1.1.0</code> coordinate is present and anonymous access is disabled.</li>
         <li>From a clean Maven cache and a read-only test identity, resolve the documented top-level dependency and confirm all required DataAI modules download from the intended private source.</li>
         <li>Run the packaged Spark smoke test with the resolved artifacts and record the runtime versions, hashes, test result, publisher, and date.</li>
     </ol>

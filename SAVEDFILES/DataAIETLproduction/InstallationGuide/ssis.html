@@ -36,20 +36,20 @@
             <p><strong>Distribution:</strong> Production</p>
             <p><strong>Source document:</strong> <code>SparkETL/docs/INSTALLATION_AND_USAGE.md</code></p>
             <p><strong>Source SHA-256:</strong> <code>fb2a75eda63323451d21910503dd0a1f738fdc23acac76aaf01398f2786bb7be</code></p>
-            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Spark-1.0.0.zip">Download the applicable package</a> | <a href="../licenses/ssis.html">Read the applicable license</a></p>
+            <p><a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Spark-1.1.0.zip">Download the applicable package</a> | <a href="../licenses/ssis.html">Read the applicable license</a></p>
 
-            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Spark-1.0.0.zip">DataAI ETL Spark 1.0.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
+            <p class="download-verification"><strong>Downloads and verification:</strong> <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Spark-1.1.0.zip">DataAI ETL Spark 1.1.0</a> | <a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=ARTIFACTS.sha256">Production checksums</a></p>
         </div>
         <h1 id="dataai-etl-ssis-spark-integration">DataAI ETL SSIS — Spark Integration</h1>
 <p>This guide installs and runs <code>DataAI.Etl.Spark</code> version
-<code>1.0.0</code>. DataAI runs inside the customer&#39;s Spark job and does not
+<code>1.1.0</code>. DataAI runs inside the customer&#39;s Spark job and does not
 require a separate DataAI service.</p>
 <p>DataAI ETL is proprietary commercial software. Production, redistribution,
 OEM, managed-service, and source-use rights require an executed agreement,
 order form, or license certificate from Yanbor LLC. Review
 <a href="../licenses/ssis.html"><code>LICENSE.md</code></a> before distributing or installing the package.
 A non-binding commercial agreement starting template is available in
-<a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Spark-1.0.0.zip" title="This referenced file is included in the downloadable package"><code>COMMERCIAL_LICENSE_TEMPLATE.md</code></a>.</p>
+<a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Spark-1.1.0.zip" title="This referenced file is included in the downloadable package"><code>COMMERCIAL_LICENSE_TEMPLATE.md</code></a>.</p>
 <h2 id="ssis-jar-installation-boundary">SSIS and JAR installation boundary</h2>
 <p>No SSIS MSI, native SSIS component, GAC-installed DataAI assembly, or automatic JAR installer is included. The authorized production package contains commercial DataAI Spark JARs that the customer explicitly uploads, publishes, or places in its Spark environment and invokes from SSIS through an Execute Process Task or approved job interface. Third-party platforms, runtimes, and drivers remain customer-provided and subject to their respective vendor license terms.</p>
 <h2 id="1-choose-an-integration-mode">1. Choose an integration mode</h2>
@@ -62,7 +62,7 @@ application and call <code>DataAiPipeline</code> from application code.</li>
 </ol>
 <p>Both modes use the same normalization, profiling, and quality engine. The
 embedded API also exposes the full analytical function catalog documented in
-<a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Spark-1.0.0.zip" title="This referenced file is included in the downloadable package">FUNCTION_CATALOG.md</a>.</p>
+<a href="../../../DownloadDataAIETL.aspx?channel=production&amp;file=DataAIETL-Spark-1.1.0.zip" title="This referenced file is included in the downloadable package">FUNCTION_CATALOG.md</a>.</p>
 <h2 id="2-check-the-runtime-prerequisites">2. Check the runtime prerequisites</h2>
 <p>The initial release is built and tested with:</p>
 <ul>
@@ -82,11 +82,11 @@ spark-submit --version
 <p>Confirm that Java reports version 17 and Spark reports the 3.5/Scala 2.12
 runtime line. The project was verified with Maven 3.9.9.</p>
 <h2 id="3-extract-and-verify-the-package">3. Extract and verify the package</h2>
-<p>Extract <code>DataAIETL-Spark-1.0.0.zip</code> to a customer-controlled directory. The deployable CLI artifact is:</p>
-<pre><code class="language-text">&lt;extract-root&gt;\lib\dataai-spark-cli-1.0.0.jar
+<p>Extract <code>DataAIETL-Spark-1.1.0.zip</code> to a customer-controlled directory. The deployable CLI artifact is:</p>
+<pre><code class="language-text">&lt;extract-root&gt;\lib\dataai-spark-cli-1.1.0.jar
 </code></pre>
 <p>Verify the checksum against <code>CHECKSUMS.sha256</code> included in the package:</p>
-<pre><code class="language-powershell">Get-FileHash &lt;extract-root&gt;\lib\dataai-spark-cli-1.0.0.jar -Algorithm SHA256
+<pre><code class="language-powershell">Get-FileHash &lt;extract-root&gt;\lib\dataai-spark-cli-1.1.0.jar -Algorithm SHA256
 </code></pre>
 <h2 id="4-fast-validation-with-the-configuration-driven-job">4. Fast validation with the configuration-driven job</h2>
 <h3 id="step-4-1-prepare-a-source-table">Step 4.1: Prepare a source table</h3>
@@ -219,13 +219,13 @@ normalized names. For example, <code>Customer ID</code> becomes <code>customer_i
 <p>On Windows PowerShell:</p>
 <pre><code class="language-powershell">spark-submit `
   --class com.dataai.etl.spark.cli.DataAiJob `
-  &lt;extract-root&gt;\lib\dataai-spark-cli-1.0.0.jar `
+  &lt;extract-root&gt;\lib\dataai-spark-cli-1.1.0.jar `
   --config customer-orders.json
 </code></pre>
 <p>On Linux or macOS:</p>
 <pre><code class="language-shell">spark-submit \
   --class com.dataai.etl.spark.cli.DataAiJob \
-  dataai-spark-cli-1.0.0.jar \
+  dataai-spark-cli-1.1.0.jar \
   --config customer-orders.json
 </code></pre>
 <p>The configuration path is opened by the Spark driver as a local file. In
@@ -233,7 +233,7 @@ cluster deploy mode, distribute it with Spark and pass its localized name:</p>
 <pre><code class="language-shell">spark-submit \
   --class com.dataai.etl.spark.cli.DataAiJob \
   --files customer-orders.json \
-  dataai-spark-cli-1.0.0.jar \
+  dataai-spark-cli-1.1.0.jar \
   --config customer-orders.json
 </code></pre>
 <h3 id="step-4-4-verify-the-results">Step 4.4: Verify the results</h3>
@@ -264,7 +264,7 @@ in the core, quality, and public API modules transitively:</p>
 <pre><code class="language-xml">&lt;dependency&gt;
   &lt;groupId&gt;com.dataai&lt;/groupId&gt;
   &lt;artifactId&gt;dataai-spark-functions&lt;/artifactId&gt;
-  &lt;version&gt;1.0.0&lt;/version&gt;
+  &lt;version&gt;1.1.0&lt;/version&gt;
 &lt;/dependency&gt;
 </code></pre>
 <p>The customer&#39;s project must also compile against its own Spark 3.5/Scala 2.12
@@ -373,7 +373,7 @@ names.</p>
 </tr>
 </tbody></table>
 <p>Supported severities are <code>INFO</code>, <code>WARNING</code>, <code>ERROR</code>, and <code>CRITICAL</code>. In version
-<code>1.0.0</code>, severity is descriptive metadata: a finding at any severity
+<code>1.1.0</code>, severity is descriptive metadata: a finding at any severity
 routes the associated record to the rejected result.</p>
 <h2 id="7-understand-the-returned-data">7. Understand the returned data</h2>
 <p><code>DataAiResult</code> provides:</p>
@@ -398,7 +398,7 @@ Spark application:</p>
 <pre><code class="language-xml">&lt;dependency&gt;
   &lt;groupId&gt;com.dataai&lt;/groupId&gt;
   &lt;artifactId&gt;dataai-spark-tableau&lt;/artifactId&gt;
-  &lt;version&gt;1.0.0&lt;/version&gt;
+  &lt;version&gt;1.1.0&lt;/version&gt;
 &lt;/dependency&gt;
 </code></pre>
 <p>Create the output bundle and explicitly persist the desired results:</p>
@@ -430,7 +430,7 @@ full reactor, then add this dependency to the customer&#39;s Spark application:<
 <pre><code class="language-xml">&lt;dependency&gt;
   &lt;groupId&gt;com.dataai&lt;/groupId&gt;
   &lt;artifactId&gt;dataai-spark-iris&lt;/artifactId&gt;
-  &lt;version&gt;1.0.0&lt;/version&gt;
+  &lt;version&gt;1.1.0&lt;/version&gt;
 &lt;/dependency&gt;
 </code></pre>
 <p>Add a customer-approved InterSystems JDBC driver separately. The DataAI JAR
@@ -497,7 +497,7 @@ Hadoop runtime configuration.</p>
 <h2 id="11-production-readiness-checklist">11. Production-readiness checklist</h2>
 <p>Before production use:</p>
 <ol>
-<li>Confirm every component uses the authorized immutable <code>1.0.0</code> version.</li>
+<li>Confirm every component uses the authorized immutable <code>1.1.0</code> version.</li>
 <li>Publish the JARs to an authenticated artifact repository.</li>
 <li>Record and verify SHA-256 checksums.</li>
 <li>Include <code>LICENSE.md</code> and verify that production users have a written DataAI
@@ -510,7 +510,7 @@ commercial agreement, order form, or license certificate.</li>
 <li>Validate performance and partitioning with production-scale data.</li>
 <li>For Tableau distribution, open/resave the Accelerator in a supported
 Tableau Desktop version, validate native connector replacement, and use an
-authorized immutable <code>1.0.0</code> adapter version.</li>
+authorized immutable <code>1.1.0</code> adapter version.</li>
 <li>For IRIS distribution, test the exact IRIS server, namespace, JDBC driver,
 Java, Spark, authentication, SQL types, read partitioning, write strategy,
 retry behavior, and least-privilege identity before release.</li>
